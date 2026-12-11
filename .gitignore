@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+
+#Executables
+*.exe
+*.o
+
+#IDE temporary files
+*.depend
+*.layout
